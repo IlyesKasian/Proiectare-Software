@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net" pages="1">
+  <diagram name="Diagrama Cazuri de Utilizare - JuriDesk" id="uc_juridesk">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1340" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c11" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;whiteSpace=nowrap;spacing=0;fontStyle=1;" value="Diagrama cazurilor de utilizare — Aplicația JuriDesk" vertex="1">
+          <mxGeometry as="geometry" x="40" y="8" width="700" height="28" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=center;fontStyle=1;fontSize=15;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontColor=#000000;" value="Sistem JuriDesk" vertex="1">
+          <mxGeometry as="geometry" x="260" y="68" width="820" height="860" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" value="Utilizator" vertex="1">
+          <mxGeometry as="geometry" x="85" y="80" width="42" height="76" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" value="Avocat titular" vertex="1">
+          <mxGeometry as="geometry" x="85" y="245" width="42" height="76" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" value="Avocat colaborator" vertex="1">
+          <mxGeometry as="geometry" x="85" y="455" width="42" height="76" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" value="Client" vertex="1">
+          <mxGeometry as="geometry" x="85" y="735" width="42" height="76" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" value="Personal administrativ" vertex="1">
+          <mxGeometry as="geometry" x="1190" y="565" width="42" height="76" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="endArrow=block;endSize=13;endFill=0;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" value="" edge="1" source="c13" target="c12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="42" y="283" />
+              <mxPoint x="42" y="118" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" parent="1" style="endArrow=block;endSize=13;endFill=0;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" value="" edge="1" source="c14" target="c12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="28" y="493" />
+              <mxPoint x="28" y="118" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c19" parent="1" style="endArrow=block;endSize=13;endFill=0;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" value="" edge="1" source="c15" target="c12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="14" y="773" />
+              <mxPoint x="14" y="118" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c20" parent="1" style="endArrow=block;endSize=13;endFill=0;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=0;entryX=1;entryY=0.2;" value="" edge="1" source="c16" target="c12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1211" y="48" />
+              <mxPoint x="175" y="48" />
+              <mxPoint x="175" y="95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Autentificare în sistem&#10;(email, parolă hash, rol)" vertex="1">
+          <mxGeometry as="geometry" x="350" y="90" width="230" height="58" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Administrare utilizatori și roluri" vertex="1">
+          <mxGeometry as="geometry" x="350" y="195" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Generare raport lunar încasări" vertex="1">
+          <mxGeometry as="geometry" x="350" y="270" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Deschidere dosar și alocare avocați" vertex="1">
+          <mxGeometry as="geometry" x="350" y="345" width="240" height="56" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Verificare unicitate nr. dosar" vertex="1">
+          <mxGeometry as="geometry" x="760" y="345" width="220" height="56" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Consultare și actualizare dosare" vertex="1">
+          <mxGeometry as="geometry" x="350" y="430" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Căutare rapidă dosar" vertex="1">
+          <mxGeometry as="geometry" x="625" y="430" width="185" height="54" />
+        </mxCell>
+        <mxCell id="c28" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Programare și confirmare termene" vertex="1">
+          <mxGeometry as="geometry" x="350" y="505" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Programare întâlniri cu clienții" vertex="1">
+          <mxGeometry as="geometry" x="350" y="580" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Încărcare și consultare documente" vertex="1">
+          <mxGeometry as="geometry" x="350" y="655" width="230" height="56" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Administrare clienți și contacte" vertex="1">
+          <mxGeometry as="geometry" x="845" y="525" width="215" height="56" />
+        </mxCell>
+        <mxCell id="c32" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Verificare unicitate CNP / CUI" vertex="1">
+          <mxGeometry as="geometry" x="845" y="440" width="210" height="52" />
+        </mxCell>
+        <mxCell id="c33" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Emitere facturi" vertex="1">
+          <mxGeometry as="geometry" x="845" y="600" width="210" height="54" />
+        </mxCell>
+        <mxCell id="c34" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Înregistrare plăți" vertex="1">
+          <mxGeometry as="geometry" x="845" y="675" width="210" height="54" />
+        </mxCell>
+        <mxCell id="c35" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Actualizare stare factură" vertex="1">
+          <mxGeometry as="geometry" x="845" y="760" width="210" height="52" />
+        </mxCell>
+        <mxCell id="c36" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Consultare dosare proprii și termene" vertex="1">
+          <mxGeometry as="geometry" x="340" y="745" width="250" height="58" />
+        </mxCell>
+        <mxCell id="c37" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;" value="Încărcare documente probatorii" vertex="1">
+          <mxGeometry as="geometry" x="340" y="825" width="250" height="56" />
+        </mxCell>
+        <mxCell id="c38" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c12" target="c21">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c39" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c13" target="c22">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c40" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c13" target="c23">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c41" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c13" target="c24">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c42" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;entryX=0;entryY=0.5;" value="" edge="1" source="c14" target="c26">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c43" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;entryX=0;entryY=0.5;" value="" edge="1" source="c14" target="c28">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c44" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;entryX=0;entryY=0.5;" value="" edge="1" source="c14" target="c29">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c45" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;entryX=0;entryY=0.5;" value="" edge="1" source="c14" target="c30">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c46" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c16" target="c31">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c47" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c16" target="c33">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c48" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c16" target="c34">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c49" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c15" target="c36">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c50" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;" value="" edge="1" source="c15" target="c37">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c51" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;strokeWidth=1.2;" value="«include»" edge="1" source="c24" target="c25">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c52" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;strokeWidth=1.2;" value="«extend»" edge="1" source="c27" target="c26">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c53" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;strokeWidth=1.2;" value="«include»" edge="1" source="c31" target="c32">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c54" parent="1" style="endArrow=open;dashed=1;endSize=10;html=1;rounded=0;strokeWidth=1.2;" value="«include»" edge="1" source="c34" target="c35">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
