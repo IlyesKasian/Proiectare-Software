@@ -1,0 +1,218 @@
+<mxfile host="Electron">
+  <diagram id="fig_5_8_comp" name="Figura 5.8 – Diagrama componentelor">
+    <mxGraphModel dx="2146" dy="1304" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1040" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#0F172A;align=left;verticalAlign=middle;" value="Diagrama componentelor sistemului JuriDesk" vertex="1">
+          <mxGeometry height="32" width="850" x="35" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="tab_1" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;verticalAlign=middle;align=left;spacingLeft=10;fontStyle=1;fontSize=13;fontFamily=Arial;fontColor=#334155;" value="Nivel 1: Prezentare Web" vertex="1">
+          <mxGeometry height="26" width="250" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_1" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="164" width="1370" x="35" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="tab_2" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;verticalAlign=middle;align=left;spacingLeft=10;fontStyle=1;fontSize=13;fontFamily=Arial;fontColor=#334155;" value="Nivel 2: Logică Web și AI" vertex="1">
+          <mxGeometry height="26" width="285" x="35" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_2" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="182" width="1370" x="35" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="tab_3" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;verticalAlign=middle;align=left;spacingLeft=10;fontStyle=1;fontSize=13;fontFamily=Arial;fontColor=#334155;" value="Nivel 3: Domeniu, Core și Persistență" vertex="1">
+          <mxGeometry height="26" width="295" x="35" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_3" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="394" width="1370" x="35" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="c_main" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Client Web (Browser)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="280" x="65" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_main" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="317" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_views" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Interfață Web&amp;nbsp;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="445" x="455" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_views" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="872" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c_tk" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«library»&lt;br&gt;&lt;b&gt;Python:Flask&amp;nbsp;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="315" x="1055" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_tk" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="1342" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_auth" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Modul Autentificare&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(51, 65, 85), rgb(172, 184, 201)); font-size: 13px; background-color: transparent;&quot;&gt;Login, sesiuni &amp;amp; RBAC&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="335" x="65" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_auth" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="372" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ctrl" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Controller Principal&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center; padding: 2px 10px 6px; font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Fațadă CRUD, validări REST &amp;amp; orchestrare AI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="370" x="485" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_ctrl" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="827" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ai" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Subsistem AI&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center; padding: 2px 10px 6px; font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Scikit-Learn&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="365" x="1005" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_ai" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="1342" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="c_models" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Modele domeniu&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="500" x="315" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_models" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="787" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="c_core" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Core &amp;amp; Conectivitate&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center; padding: 2px 10px 6px; font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;database.py &amp;amp; config.py&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="415" x="65" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_core" parent="1" style="shape=component;jettyWidth=6;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="452" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="c_uploads" parent="1" style="shape=rect;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;align=center;verticalAlign=middle;rounded=1;arcSize=3;" value="&lt;div style=&quot;text-align: center; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«artifact»&lt;br&gt;&lt;b&gt;Arhivă Documente&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center; padding: 2px 10px 6px; font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;Depozit fișiere PDF / DOCX&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="275" x="1095" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="ico_c_uploads" parent="1" style="shape=note;size=7;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="18" width="14" x="1346" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="u_main_v" edge="1" parent="1" source="c_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;endArrow=open;endSize=9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" target="c_views" value="«HTTPS»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u_v_tk" edge="1" parent="1" source="c_views" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;endArrow=open;endSize=9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" target="c_tk" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="if_auth" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=middle;labelPosition=right;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingLeft=6;" value="IAutentificare" vertex="1">
+          <mxGeometry height="26" width="26" x="317" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="w_auth_req" edge="1" parent="1" source="c_views" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;exitX=0.18;exitY=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="252" />
+              <mxPoint x="330" y="252" />
+            </Array>
+            <mxPoint x="330" y="264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_auth_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="380" as="sourcePoint" />
+            <mxPoint x="330" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_gest" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=middle;labelPosition=right;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingLeft=6;" value="IGestiuneCabinet" vertex="1">
+          <mxGeometry height="26" width="26" x="665" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="w_gest_req" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="678" y="220" as="sourcePoint" />
+            <mxPoint x="678" y="264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_gest_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="678" y="380" as="sourcePoint" />
+            <mxPoint x="678" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_ai" parent="1" style="shape=providedRequiredInterface;html=1;direction=west;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=top;labelPosition=center;align=center;verticalAlign=bottom;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingBottom=4;" value="IPredictieAI" vertex="1">
+          <mxGeometry height="26" width="26" x="917" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="w_ai_req" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="855" y="432" as="sourcePoint" />
+            <mxPoint x="917" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_ai_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="432" as="sourcePoint" />
+            <mxPoint x="943" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_sec" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=middle;labelPosition=right;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingLeft=6;" value="ISecuritateConturi" vertex="1">
+          <mxGeometry height="26" width="26" x="342" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="w_sec_req" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="485" as="sourcePoint" />
+            <mxPoint x="355" y="542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_sec_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="660" as="sourcePoint" />
+            <mxPoint x="355" y="568" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_dom" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=middle;labelPosition=left;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingRight=6;" value="IPersistentaDomeniu" vertex="1">
+          <mxGeometry height="26" width="26" x="637" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="w_dom_req" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="485" as="sourcePoint" />
+            <mxPoint x="650" y="542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_dom_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="660" as="sourcePoint" />
+            <mxPoint x="650" y="568" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_ai_mod" edge="1" parent="1" source="c_ai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;endArrow=open;endSize=9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.9;entryY=0;" target="c_models" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1187" y="555" />
+              <mxPoint x="765" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_db" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=middle;labelPosition=right;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingLeft=6;" value="IDatabaseDriver" vertex="1">
+          <mxGeometry height="26" width="26" x="402" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="w_db_req" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="765" as="sourcePoint" />
+            <mxPoint x="415" y="802" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_db_prv" edge="1" parent="1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="866" as="sourcePoint" />
+            <mxPoint x="415" y="828" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="if_sql" parent="1" style="shape=providedRequiredInterface;html=1;direction=north;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;verticalLabelPosition=top;labelPosition=center;align=center;verticalAlign=bottom;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#0F172A;spacingBottom=4;" value="IMySQL" vertex="1">
+          <mxGeometry height="26" width="26" x="542" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="w_sql_req" edge="1" parent="1" source="c_core" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;entryX=0.282;entryY=0.154;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.998;exitY=0.556;exitDx=0;exitDy=0;exitPerimeter=0;" target="if_sql" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="918" as="sourcePoint" />
+            <mxPoint x="542" y="918" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_sql_prv" edge="1" parent="1" source="f_LsLmZIfpDmBB2aWhG0-1" style="endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;entryX=0.299;entryY=0.872;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.001;exitY=0.582;exitDx=0;exitDy=0;exitPerimeter=0;" target="if_sql" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="918" as="sourcePoint" />
+            <mxPoint x="568" y="918" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u_mod_up" edge="1" parent="1" source="c_models" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;endArrow=open;endSize=9;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.88;exitY=1;entryX=0.5;entryY=0;" target="c_uploads" value="«use»&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="755" y="815" />
+              <mxPoint x="1232" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f_LsLmZIfpDmBB2aWhG0-1" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;font-family: Arial; padding: 6px 28px 4px 10px; font-size: 14px; color: rgb(15, 23, 42);&quot;&gt;«database»&lt;br&gt;&lt;b&gt;SGBD MySQL 8.0&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family: Arial; padding: 2px 10px 6px; font-size: 13px; color: rgb(51, 65, 85);&quot;&gt;tabele InnoDB &amp;amp; vedere dashboard&lt;/div&gt;" vertex="1">
+          <mxGeometry height="109" width="322" x="644" y="862" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

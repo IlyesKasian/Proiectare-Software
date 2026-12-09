@@ -1,0 +1,155 @@
+<mxfile host="Electron">
+  <diagram id="fig_5_3_obj" name="Figura 5.3 – Diagrama obiectelor">
+    <mxGraphModel dx="1493" dy="907" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="960" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#0F172A;align=left;verticalAlign=middle;" value="Diagrama obiectelor: Instantaneu (snapshot) scenariu real JuriDesk" vertex="1">
+          <mxGeometry height="34" width="900" x="35" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="o_av" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;av_pop : Avocat&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_utilizator = 1&lt;br/&gt;id_avocat = 1&lt;br/&gt;nume = &quot;Pop&quot;&lt;br/&gt;prenume = &quot;Ioan&quot;&lt;br/&gt;rol = &quot;titular&quot;&lt;br/&gt;specializare = &quot;Drept Civil&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="156" width="290" x="110" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="o_inst" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;inst_trib : Instanta&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_instanta = 2&lt;br/&gt;denumire = &quot;Tribunalul Maramureș&quot;&lt;br/&gt;tip_instanta = &quot;tribunal&quot;&lt;br/&gt;localitate = &quot;Baia Mare&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="285" x="482" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="o_cli" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;cli_popescu : Client&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_client = 1&lt;br/&gt;tip_client = &quot;PF&quot;&lt;br/&gt;nume_denumire = &quot;Popescu Vasile&quot;&lt;br/&gt;cnp_cui = &quot;1980412245678&quot;&lt;br/&gt;adresa = &quot;Str. Victoriei 12, Baia Mare&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142" width="315" x="847" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="o_ct" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;ct_tel : ContactClient&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_contact = 1&lt;br/&gt;tip_contact = &quot;telefon&quot;&lt;br/&gt;valoare = &quot;0740112233&quot;&lt;br/&gt;principal = true&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="250" x="1260" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="o_da" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;da_alocare : DosarAvocat&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;rol_in_dosar = &quot;coordonator&quot;&lt;br/&gt;data_asociere = 2026-01-15&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="275" x="117" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="o_dosar" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;dosar_1420 : Dosar&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_dosar = 1&lt;br/&gt;numar_dosar = &quot;1420/100/2026&quot;&lt;br/&gt;obiect_cauza = &quot;Revendicare imobiliară&quot;&lt;br/&gt;faza_procedurala = &quot;fond&quot;&lt;br/&gt;stare = &quot;activ&quot;&lt;br/&gt;data_deschidere = 2026-01-15&lt;br/&gt;data_inchidere = null&lt;/div&gt;" vertex="1">
+          <mxGeometry height="178" width="315" x="467" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="o_doc" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;doc_proba : Document&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_document = 1&lt;br/&gt;denumire = &quot;Extras_CF_Imobil.pdf&quot;&lt;br/&gt;tip_document = &quot;probatoriu&quot;&lt;br/&gt;cale_fisier = &quot;uploads/dosar_1/extras_cf.pdf&quot;&lt;br/&gt;data_incarcare = 2026-01-16 11:20&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142" width="315" x="847" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="o_ucli" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;u_client : Utilizator&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_utilizator = 4&lt;br/&gt;nume = &quot;Popescu&quot;&lt;br/&gt;prenume = &quot;Vasile&quot;&lt;br/&gt;email = &quot;vasile.popescu@gmail.com&quot;&lt;br/&gt;rol = &quot;client&quot;&lt;br/&gt;activ = true&lt;/div&gt;" vertex="1">
+          <mxGeometry height="156" width="275" x="1250" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="o_termen" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;termen_fond : Termen&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_termen = 1&lt;br/&gt;data_termen = 2026-12-10 09:30&lt;br/&gt;tip_termen = &quot;ședință de judecată&quot;&lt;br/&gt;stare = &quot;programat&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="290" x="110" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="o_intalnire" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;intalnire_preg : Intalnire&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_intalnire = 1&lt;br/&gt;data_intalnire = 2026-12-05 14:00&lt;br/&gt;locatie = &quot;Sediul cabinetului / Online&quot;&lt;br/&gt;subiect = &quot;Pregătire probatoriu fond&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="305" x="472" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="o_fact" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;fact_onorariu : Factura&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_factura = 1&lt;br/&gt;numar_factura = &quot;JD-2026-001&quot;&lt;br/&gt;data_emitere = 2026-01-18&lt;br/&gt;suma_totala = 4500.00&lt;br/&gt;stare = &quot;platita_partial&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142" width="280" x="865" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="o_pred" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;pred_factura : PredictiePlata&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_predictie = 1&lt;br/&gt;probabilitate_plata_la_timp = 0.8850&lt;br/&gt;valoare_prezisa = 12.0&lt;br/&gt;clasa_prezisa = &quot;La timp&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="300" x="1235" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="o_ta" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;ta_prezenta : TermenAvocat&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;prezenta_confirmata = true&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="260" x="125" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="o_plata" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;plata_avans : Plata&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_plata = 1&lt;br/&gt;data_plata = 2026-01-20 14:15&lt;br/&gt;suma_platita = 2500.00&lt;br/&gt;metoda_plata = &quot;transfer_bancar&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="280" x="865" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="o_met" parent="1" style="shape=rect;html=1;whiteSpace=wrap;overflow=fill;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontColor=#0F172A;align=left;verticalAlign=top;spacing=0;rounded=1;arcSize=2;" value="&lt;div style=&quot;text-align:center;padding:5px;background-color:#FFFFFF;border-bottom:1.5px solid #1E293B;font-size:14px;color:#0F172A;&quot;&gt;&lt;u&gt;&lt;b&gt;metrica_clf : MetriciModel&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;padding:6px 9px;font-size:13px;line-height:1.35;color:#0F172A;&quot;&gt;id_metrica = 1&lt;br/&gt;nume_model = &quot;LogisticRegression&quot;&lt;br/&gt;acuratete = 0.9583&lt;br/&gt;f1_score = 0.9700&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="300" x="1235" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="l_av_dos" edge="1" parent="1" source="o_av" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.25;" target="o_dosar" value="echipă_dosar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="280" />
+              <mxPoint x="430" y="280" />
+              <mxPoint x="430" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_da_stem" edge="1" parent="1" source="o_da" style="dashed=1;dashPattern=6 4;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;exitX=0.5;exitY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_av_ter" edge="1" parent="1" source="o_av" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.002;exitY=0.896;entryX=0;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="o_termen" value="participare">
+          <mxGeometry relative="1" x="-0.1628" as="geometry">
+            <Array as="points">
+              <mxPoint x="110.6" y="219.9" />
+              <mxPoint x="56" y="219.9" />
+              <mxPoint x="56" y="627" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_ta_stem" edge="1" parent="1" source="o_ta" style="dashed=1;dashPattern=6 4;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="83" y="767" />
+            </Array>
+            <mxPoint x="83" y="627" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_av_int" edge="1" parent="1" source="o_av" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0.5;entryY=1;exitDx=0;exitDy=0;" target="o_intalnire" value="participă_întâlnire">
+          <mxGeometry relative="1" x="0.2139" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="26" y="152" />
+              <mxPoint x="26" y="875" />
+              <mxPoint x="624.5" y="875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_inst_dos" edge="1" parent="1" source="o_inst" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="o_dosar" value="judecă">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_cli_ct" edge="1" parent="1" source="o_cli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="o_ct" value="contact">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_cli_dos" edge="1" parent="1" source="o_cli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1;entryX=0.8;entryY=0;" target="o_dosar" value="deține">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="262" />
+              <mxPoint x="719" y="262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_cli_u" edge="1" parent="1" source="o_cli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" target="o_ucli" value="cont_portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1115" y="262" />
+              <mxPoint x="1387" y="262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_dos_doc" edge="1" parent="1" source="o_dosar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="o_doc" value="document">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_u_doc" edge="1" parent="1" source="o_ucli" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="o_doc" value="încarcă">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_dos_ter" edge="1" parent="1" source="o_dosar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1;entryX=0.5;entryY=0;" target="o_termen" value="termen">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="515" />
+              <mxPoint x="255" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_dos_int" edge="1" parent="1" source="o_dosar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="o_intalnire" value="întâlnire">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_dos_fac" edge="1" parent="1" source="o_dosar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.8;exitY=1;entryX=0.5;entryY=0;" target="o_fact" value="factură">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="719" y="515" />
+              <mxPoint x="1005" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_fac_pla" edge="1" parent="1" source="o_fact" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="o_plata" value="plată">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_fac_prd" edge="1" parent="1" source="o_fact" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.45;entryX=0;entryY=0.5;" target="o_pred" value="predicție">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_met_prd" edge="1" parent="1" source="o_met" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;strokeColor=#1E293B;strokeWidth=1.5;fontFamily=Arial;fontSize=12;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="o_pred" value="metrici">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

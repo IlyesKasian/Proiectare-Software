@@ -1,0 +1,236 @@
+<mxfile host="Electron">
+  <diagram id="fig_5_6_collab" name="Figura 5.6 – Diagrama de colaborare">
+    <mxGraphModel dx="2575" dy="1565" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;" value="Diagrama de colaborare: Încărcare și salvare fizică document probatoriu" vertex="1">
+          <mxGeometry height="32" width="980" x="25" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="sd_frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=430;height=28;strokeWidth=1.6;fontFamily=Arial;fontSize=13;fontStyle=1;" value="Încărcare și salvare document probatoriu" vertex="1">
+          <mxGeometry height="1040" width="2550" x="149" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="c_cli" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=1.8;fontFamily=Arial;fontSize=13;fontStyle=1;align=center;" value=":Client" vertex="1">
+          <mxGeometry height="80" width="56" x="70" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="c_view" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«boundary»&lt;br&gt;&lt;b&gt;PortalClientWeb&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="200" x="430" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ctrl" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«control»&lt;br&gt;&lt;b&gt;AppController&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="240" x="1020" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="c_u" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«entity»&lt;br&gt;&lt;b&gt;Utilizator&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="190" x="693" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dosar" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«entity»&lt;br&gt;&lt;b&gt;Dosar&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="190" x="985" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c_audit" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«entity»&lt;br&gt;&lt;b&gt;JurnalAudit&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="200" x="1310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c_notif" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«entity»&lt;br&gt;&lt;b&gt;Notificare&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="200" x="1040" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="c_doc" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«entity»&lt;br&gt;&lt;b&gt;Document&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="240" x="1720" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="c_av" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«service»&lt;br&gt;&lt;b&gt;ServiciuAntivirus&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="230" x="2250" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="c_fs" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«storage»&lt;br&gt;&lt;b&gt;ArhivaDocumente&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="235" x="1480" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="c_db" parent="1" style="shape=rect;html=1;whiteSpace=wrap;strokeWidth=1.8;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;rounded=1;arcSize=4;" value="«database»&lt;br&gt;&lt;b&gt;MySQL&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="235" x="1960" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_1" edge="1" parent="1" source="c_cli" style="endArrow=none;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c_view">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_1" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1: incarcaDocumente(listaFisiere)" vertex="1">
+          <mxGeometry height="24" width="265" x="145" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="472" as="sourcePoint" />
+            <mxPoint x="330" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_1_5" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="510" as="sourcePoint" />
+            <mxPoint x="220" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_5" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.5: raportFinal(nrReusite, nrEsuate)" vertex="1">
+          <mxGeometry height="24" width="275" x="140" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_self_ui" edge="1" parent="1" source="c_view" style="endArrow=none;strokeWidth=1.6;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.35;exitY=1;entryX=0.65;entryY=1;" target="c_view">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="566" />
+              <mxPoint x="560" y="566" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_self_ui" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="502" y="578" as="sourcePoint" />
+            <mxPoint x="558" y="578" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_1" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.1: *[pentru fiecare fișier] valideazaFisierClient(fisier)" vertex="1">
+          <mxGeometry height="22" width="390" x="335" y="588" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_1_2" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;fontColor=#991B1B;align=center;verticalAlign=middle;" value="1.2: *[pentru fiecare fișier] [fisier_invalid] afiseazaEroare(mesaj)" vertex="1">
+          <mxGeometry height="22" width="390" x="335" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_1_4" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.4: *[pentru fiecare fișier] [succes] actualizeazaListaDocumente(docSalvat)" vertex="1">
+          <mxGeometry height="22" width="420" x="320" y="636" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_2" edge="1" parent="1" source="c_view" style="endArrow=none;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c_ctrl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_1_3" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.3: *[pentru fiecare fișier] [fisier_valid]&lt;br/&gt;docSalvat := adaugaDocument(fisier, idDosar)" vertex="1">
+          <mxGeometry height="36" width="360" x="645" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="770" y="472" as="sourcePoint" />
+            <mxPoint x="880" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_ctrl_err" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880" y="510" as="sourcePoint" />
+            <mxPoint x="770" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_ctrl_err" parent="1" style="text;html=1;fontSize=11.5;fontFamily=Arial;fontColor=#991B1B;align=center;verticalAlign=middle;" value="1.3.2: [sesiune_expirata] redirectLogin()&lt;br/&gt;1.3.5: [dosar_inexistent || dosar_arhivat] refuzCuMesaj(...)&lt;br/&gt;1.3.8: [!autorizat] refuzCuMesaj(&quot;Acces neautorizat&quot;)" vertex="1">
+          <mxGeometry height="54" width="370" x="640" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_u" edge="1" parent="1" source="c_ctrl" style="endArrow=none;strokeWidth=1.6;edgeStyle=orthogonalEdgeStyle;exitX=0.15;exitY=0;entryX=0.5;entryY=1;" target="c_u">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_1" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="796" y="253.77999999999997" as="sourcePoint" />
+            <mxPoint x="796" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_1" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=right;verticalAlign=middle;" value="1.3.1: sesiuneValida := verificaSesiune()" vertex="1">
+          <mxGeometry height="24" width="285" x="735" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_d" edge="1" parent="1" source="c_ctrl" style="endArrow=none;strokeWidth=1.6;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="c_dosar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_3" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1088" y="275" as="sourcePoint" />
+            <mxPoint x="1088" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_3" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=left;verticalAlign=middle;" value="1.3.3: [sesiuneValida] d := getById(idDosar)&lt;br/&gt;1.3.6: [dosarActiv] autorizat := verificaAutorizare(idClient)" vertex="1">
+          <mxGeometry height="40" width="182" x="1088" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_audit" edge="1" parent="1" source="c_ctrl" style="endArrow=none;strokeWidth=1.6;edgeStyle=orthogonalEdgeStyle;exitX=0.85;exitY=0;entryX=0.5;entryY=1;" target="c_audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_audit" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1426" y="268.8" as="sourcePoint" />
+            <mxPoint x="1426" y="213" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_audit" parent="1" style="text;html=1;fontSize=11.5;fontFamily=Arial;align=left;verticalAlign=middle;" value="1.3.4: [dosar_inexistent || dosar_arhivat] inregistreazaAudit(..., &quot;RESPINS&quot;)&lt;br&gt;1.3.7: [!autorizat] inregistreazaAudit(..., &quot;NEAUTORIZAT&quot;)&lt;br&gt;&lt;span style=&quot;color: light-dark(rgb(15, 23, 42), rgb(255, 255, 255));&quot;&gt;1.3.9.6: [fisier_infectat] inregistreazaAudit(..., &quot;INFECTAT&quot;)&lt;/span&gt;&lt;br&gt;1.3.10: [succes] inregistreazaAudit(idClient, idDocument, data, &quot;INCARCAT&quot;)" vertex="1">
+          <mxGeometry height="72" width="460" x="1440" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_notif" edge="1" parent="1" source="c_ctrl" style="endArrow=none;strokeWidth=1.6;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c_notif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_11" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1152" y="604" as="sourcePoint" />
+            <mxPoint x="1152" y="730.61" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_11" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=left;verticalAlign=middle;" value="1.3.11: [succes] trimiteNotificareAsincron(idAvocat, idDocument)&lt;br/&gt;&lt;i&gt;(eșecul notificării nu anulează încărcarea)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="40" width="380" x="1171" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_doc" edge="1" parent="1" source="c_ctrl" style="endArrow=none;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c_doc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_1_3_9" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.3.9: [autorizat] docSalvat := adauga(den, tip, fisier, idDosar)" vertex="1">
+          <mxGeometry height="24" width="400" x="1290" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_9" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="472" as="sourcePoint" />
+            <mxPoint x="1550" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_doc_dup" edge="1" parent="1" style="endArrow=open;dashed=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1550" y="510" as="sourcePoint" />
+            <mxPoint x="1430" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_doc_dup" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.3.9.3: [duplicat_gasit] returneaza(docExistent)" vertex="1">
+          <mxGeometry height="24" width="360" x="1310" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_self_doc" edge="1" parent="1" source="c_doc" style="endArrow=none;strokeWidth=1.6;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.35;exitY=0;entryX=0.65;entryY=0;" target="c_doc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1804" y="410" />
+              <mxPoint x="1876" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_self_doc" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1808" y="398" as="sourcePoint" />
+            <mxPoint x="1872" y="398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_self_doc" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.3.9.1: hash := calculeazaHash(fisier) [SHA-256]&lt;br/&gt;1.3.9.7: [!fisier_infectat] fisierCriptat := cripteazaFisier(fisier)" vertex="1">
+          <mxGeometry height="40" width="390" x="1670" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_av" edge="1" parent="1" source="c_doc" style="endArrow=none;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c_av">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_9_5" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2045" y="472" as="sourcePoint" />
+            <mxPoint x="2165" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_9_5" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=center;verticalAlign=middle;" value="1.3.9.5: [!duplicat_gasit]&lt;br/&gt;curat := scaneazaFisier(fisier)" vertex="1">
+          <mxGeometry height="36" width="260" x="1975" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_fs" edge="1" parent="1" source="c_doc" style="endArrow=none;strokeWidth=1.6;edgeStyle=orthogonalEdgeStyle;exitX=0.15;exitY=1;entryX=0.85;entryY=0;" target="c_fs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_9_8" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1736" y="558" as="sourcePoint" />
+            <mxPoint x="1736" y="658" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_9_8" parent="1" style="text;html=1;fontSize=12;fontFamily=Arial;align=right;verticalAlign=middle;" value="1.3.9.8: [!fisier_infectat] caleFisier := scrieFisierFizic(fisierCriptat, cale)&lt;br/&gt;1.3.9.12: [insert_esuat] stergeFisierFizic(caleFisier)" vertex="1">
+          <mxGeometry height="40" width="445" x="1280" y="588" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk_db" edge="1" parent="1" source="c_doc" style="endArrow=none;strokeWidth=1.6;edgeStyle=orthogonalEdgeStyle;exitX=0.85;exitY=1;entryX=0.15;entryY=0;" target="c_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_3_9_db" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=7;strokeWidth=1.4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2021" y="706" as="sourcePoint" />
+            <mxPoint x="2021" y="806" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_1_3_9_db" parent="1" style="text;html=1;fontSize=11.5;fontFamily=Arial;align=left;verticalAlign=middle;" value="1.3.9.2: docExistent := cautaDupaHash(hash)&lt;br/&gt;1.3.9.4: [!duplicat_gasit] versiune := obtineUrmatoareaVersiune(idDosar, den)&lt;br/&gt;1.3.9.9: [scriere_reusita] idDocument := insertMetadateDocument(caleFisier, hash, versiune)&lt;br/&gt;1.3.9.10: [insert_reusit] commit()&lt;br/&gt;1.3.9.11: [insert_esuat] rollback()" vertex="1">
+          <mxGeometry height="90" width="540" x="2038" y="707" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
